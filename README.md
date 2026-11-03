@@ -1,19 +1,19 @@
-# Shimbo Academy Network Implentation.
-# Patrick O. Selvy
+# Shimbo Academy Network Implementation
+**Patrick O. Selvy**
 > Technical Project Coordination Portfolio
 ## Project Overview 
-The repository document is an end-to-end summary of a technical infrastructure implementation project for the ***Shimbo Academy***, a fictional school based in Zambia, Africa, preparing to introduce technology‑based education and classroom computing in a semi‑remote location of Zambia.
+This repository documents an end-to-end of a technical infrastructure implementation project for the ***Shimbo Academy***, a fictional school based in Zambia, Africa, preparing to introduce technology‑based education and classroom computing in a semi‑remote location of Zambia.
 
 I created this project to demonstrate how I would coordinate the technical implementation and design the network, from the initial customer request through the project planning, execution, issue resolution, testing, customer acceptance, operational handoff, and close out. 
 
 The repository focuses on project-coordination responsibilities surrounding technical work, including:
 
-- Translating customers needs into defined project requirements.
+- Translating customer needs into defined project requirements.
 - Establishing project scope, objectives, assumptions, and acceptance criteria.
 - Organizing activities, milestones, technical personnel, and vendors.
 - Tracking project risks, issues, decisions, and action items.
 - Managing changes to requirements, schedules, and scope.
-- Communication of project status.
+- Communicating project status.
 - Coordinating testing, customer acceptance, and operational handoff.
 - Documenting outcomes and lessons learned.
 
@@ -31,26 +31,24 @@ However, much of that experience occurred within operational or technical positi
 
 The project scenario is built from my completed Western Governors University IT Capstone in Network Operations and Security. 
 
-The academic work proposed the implementation of of a new network for the **Shimbo Academy**. The scenario included a school with two buildings, no existing network infrastructure, approximately 150 anticipated users, classroom technology requirements, internet connectivity, network segmentation, wireless access, equipment, procurement, implementation activities, testing, and operational handoff. 
+The academic work proposed the implementation of a new network for the **Shimbo Academy**. The scenario included a school with two buildings, no existing network infrastructure, approximately 150 anticipated users, classroom technology requirements, internet connectivity, network segmentation, wireless access, equipment, procurement, implementation activities, testing, and operational handoff. 
 
 The capstone also included an after-action scenario describing the project events. 
 
 - Procurement and international shipping delays.
-- Equipment Availability constraints.
+- Equipment availability constraints.
 - A workaround for unavailable cable-management materials.
 - Configuration time recovered through software-defined networking.
 - An unexpected WAN addressing and NAT issue.
 - Coordination with vendor technical support.
-- The addition of two servers after the initial requirements were development.
-- Change to content-filtering controls
+- The addition of two servers after the initial requirements were developed.
+- Changes to content-filtering controls.
 - Differences between the planned and final schedules.
 
-The approved capstone is preserved as a frozen source documents under:
+The approved capstone is preserved as frozen source documents under [`Resources/documents/academic-capstones`](./Resources/documents/academic-capstones).
 
 >[!WARNING]
 >DO NOT CHANGE CAPSTONE DOCUMENTS
-
-Resources/documents/academic-capstones
 
 The original document has not been rewritten to make it appear more comprehensive than the academic assignment required. 
 
@@ -89,13 +87,13 @@ The completed repository provides evidence of capabilities relevant to:
 
 ## Repository Navigation
 
-| Section | Content| 
-|---|---|
-|Resources/ | Frozen capstone source document, supporting diagrams, and reference material |
-|project-initiation/ | Customer request, business case, charter, scope, stakeholders, assumptions, and authorization |
-|project-planning/ | Requirements, WBS, schedule, RACI, communications, budget, vendor comparisons, procurement, and risk planning |
-|project-controls/ | RAID log, decision log, change requests, schedule updates, and variance tracking |
-|project-execution/ | Action log, Meeting Minutes, Status reports |
-|testing-and-handoff/ | Test plan, requirements traceability, acceptance records, and go-live readiness |
-|project-closeout/ | Handoff documentation, final report, after-action review, and lessons learned |
-|diagrams/ | Network diagrams |
+| Section | Content | Status |
+|---|---|---|
+|[Resources/](./Resources/documents/academic-capstones) | Frozen capstone source documents, supporting diagrams, and reference material | Complete |
+|[project-initiation/](./project-initiation) | Customer request, business case, charter, scope, stakeholders, assumptions, and authorization | In progress |
+|[project-planning/](./project-planning) | Requirements, WBS, schedule, RACI, communications, budget, vendor comparisons, procurement, and risk planning | Planned |
+|[project-controls/](./project-controls) | RAID log, decision log, change requests, schedule updates, and variance tracking | Planned |
+|[project-execution/](./project-execution) | Action log, meeting minutes, status reports | Planned |
+|[testing-and-handoff/](./testing-and-handoff) | Test plan, requirements traceability, acceptance records, and go-live readiness | Planned |
+|[project-closeout/](./project-closeout) | Handoff documentation, final report, after-action review, and lessons learned | Planned |
+|[diagrams/](./diagrams) | Network diagrams | Planned |

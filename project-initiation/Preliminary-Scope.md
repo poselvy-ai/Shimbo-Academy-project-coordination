@@ -1,39 +1,39 @@
 # Project Purpose
-Shimbo Academy is seeking a wired / wireless network infrastructure that will bring internet connectivity to their school 
+Shimbo Academy is seeking a wired / wireless network infrastructure that will bring internet connectivity to the school.
 
-# Preliminayr Objective
-Allow digital recourses in the classroom. The network also must support 150 user to include students, teachers, administrative staff, and future growth. 
+# Preliminary Objective
+Enable digital resources in the classroom. The network must also support 150 users, including students, teachers, administrative staff, and future growth. 
 
 # In-scope work
-based on current correspondence 
-- Preliminary site and require assessment
+Based on current correspondence:
+- Preliminary site and requirements assessment
 - ISP availability assessment
 - Interconnection between school buildings
 - Network segmentation and security
 - Equipment and material procurement
 - Coordination and local installation labor
-- Network Configuration and testing
+- Network configuration and testing
 - Documentation, knowledge transfer, and handoff
 
-# Currently out of Scope
-based on current correspondence
--End user device procurement 
--user account administration 
--File administration
--Student Participation in installation
--On going monitoring
--Other unapproved applications or server services
+# Currently out of scope
+Based on current correspondence:
+- End-user device procurement
+- User account administration
+- File administration
+- Student participation in installation
+- Ongoing monitoring
+- Other unapproved applications or server services
 
 # Preliminary deliverables
-Describes categories, not final quantities
+Describes categories, not final quantities.
 - Physical and logical design
-- Procurement Recommendation
-- Installed Wired & Wireless infrastructure
+- Procurement recommendation
+- Installed wired and wireless infrastructure
 - Configured network
-- Test Results
+- Test results
 - As-built documentation
 - Knowledge transfer documentation
-- Operational Handoff
+- Operational handoff
 
 # Scope boundaries and unresolved items
 - Final building measurements are unavailable.
